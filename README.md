@@ -113,7 +113,13 @@ Pick the one that moves you, drop its `SKILL.md` into your skills folder, or cop
 
 **会花钱或登录吗？** 不会。每个技能都写明只读公开信息、不登录、不下单；要花钱或对外发布，先经你批准。
 
-**许可证？** MIT-NC：非商业可用，商业使用需另行许可。见 LICENSE。
+**许可证？** MIT-NC：非商业可用，商业使用需另行许可。想商用可以联系作者谈授权：[点这里留言](https://github.com/helix1998/muse-72-skills/issues/new?title=%5B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%5D)，写清想做什么、用在哪、规模多大。见 LICENSE。
+
+## 商用授权 / Commercial licensing
+
+默认非商业（MIT-NC）。如果想把这 72 个技能用在收费产品、付费服务或商业项目里，请先联系作者取得书面许可：[商用授权留言入口](https://github.com/helix1998/muse-72-skills/issues/new?title=%5B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%5D)。留言时写清用途、产品形态和规模，方便一次谈清。
+
+Commercial use needs separate written permission. Contact the author: https://github.com/helix1998/muse-72-skills/issues/new?title=%5B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%5D
 
 ## Support / 支持
 
