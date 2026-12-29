@@ -1,0 +1,3 @@
+# Muse 72 Companion Skills
+Unofficial companion skills for 72 Ways to Play with Muse. 72 SKILL.md files under skills/, catalog in catalog.json.
+Family: plays https://github.com/helix1998/muse-72-ways (site https://helix1998.github.io/muse-72-ways/), main project https://github.com/helix1998/helix-beach-os, templates court-approve, top3-of-100, wei-zheng-watch, beach-office-3d, space-island-map, swarm-spaces, question-heatmap under https://github.com/helix1998/
